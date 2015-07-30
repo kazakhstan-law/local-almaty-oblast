@@ -19,3 +19,12 @@ version_date:
   kaz: 2005-04-28
 source:
   kaz: https://zan.gov.kz/client/#!/doc/24252/kaz/28.04.2005
+repealed_on: 2018-02-01
+repealed_by:
+  code: '118004'
+  key: G15DJ47223M
+  requisite: Решение Илийского районного маслихата Алматинской области от 30 июля 2015 года № 47-223
+  title:
+    rus: О признании утратившим силу решений районного маслихата
+    kaz: Іле аудандық мәслихаты шешімдерінің күшін жою туралы
+  link: https://zan.gov.kz/client/#!/doc/118004/rus
