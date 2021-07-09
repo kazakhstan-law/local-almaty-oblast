@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/78126/kaz/10.02.2014
   rus: https://zan.gov.kz/client/#!/doc/78126/rus/10.02.2014
+repealed_on: 2021-09-20
+repealed_by:
+  code: '158433'
+  key: G21DJ01035M
+  requisite: Решение Илийского районного маслихата Алматинской области от 9 июля 2021 года № 10-35
+  title:
+    rus: О признании утратившими силу некоторых решений Илийского районного маслихата
+    kaz: Іле аудандық мәслихатының кейбір шешімдерінің күші жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/158433/rus
