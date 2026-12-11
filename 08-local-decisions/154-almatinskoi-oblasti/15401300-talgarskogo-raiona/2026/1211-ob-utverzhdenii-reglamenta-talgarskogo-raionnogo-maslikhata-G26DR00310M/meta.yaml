@@ -1,0 +1,25 @@
+key: G26DR00310M
+akn: /akn/kz/act/2026-12-11/G26DR00310M
+act_code: '234353'
+requisite: Решение Талгарского районного маслихата Алматинской области от 11 декабря 2026 года № 3-10
+title:
+  rus: Об утверждении регламента Талгарского районного маслихата
+  kaz: Талғар аудындық мәслихатының регламентін бекіту туралы
+form: РЕШ
+type_codes:
+- РЕГЛ
+- РЕШ
+approved_on: 2026-12-11
+approved_by:
+- '154013000002'
+versions:
+- date: 2026-12-11
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-11
+  rus: 2026-12-11
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234353/kaz/11.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234353/rus/11.12.2026
