@@ -1,0 +1,25 @@
+key: G26DK00042M
+akn: /akn/kz/act/2026-12-18/G26DK00042M
+act_code: '234744'
+requisite: Решение Карасайского районного маслихата Алматинской области от 18 декабря 2026 года № 4-2
+title:
+  rus: О бюджете Карасайского района на 2027-2029 годы
+  kaz: Қарасай ауданының 2027-2029 жылдарға арналған бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-18
+in_force_from: 2027-01-01
+approved_by:
+- '154015000002'
+versions:
+- date: 2026-12-18
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-18
+  rus: 2026-12-18
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234744/kaz/18.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234744/rus/18.12.2026

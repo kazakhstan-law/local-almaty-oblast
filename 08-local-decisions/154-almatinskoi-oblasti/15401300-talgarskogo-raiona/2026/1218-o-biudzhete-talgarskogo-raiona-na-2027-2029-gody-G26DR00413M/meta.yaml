@@ -1,0 +1,25 @@
+key: G26DR00413M
+akn: /akn/kz/act/2026-12-18/G26DR00413M
+act_code: '234745'
+requisite: Решение Талгарского районного маслихата Алматинской области от 18 декабря 2026 года № 4-13
+title:
+  rus: О бюджете Талгарского района на 2027-2029 годы
+  kaz: Талғар ауданының 2027-2029 жылдарға арналған бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-18
+in_force_from: 2027-01-01
+approved_by:
+- '154013000002'
+versions:
+- date: 2026-12-18
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-18
+  rus: 2026-12-18
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234745/kaz/18.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234745/rus/18.12.2026
