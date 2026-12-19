@@ -1,0 +1,25 @@
+key: G26DB00039M
+akn: /akn/kz/act/2026-12-19/G26DB00039M
+act_code: '234733'
+requisite: Решение маслихата города Қонаев Алматинской области от 19 декабря 2026 года № 3-9
+title:
+  rus: О бюджете города Қонаев на 2027-2029 годы
+  kaz: Қонаев қаласының 2027-2029 жылдарға арналған бюджеті туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-19
+in_force_from: 2027-01-01
+approved_by:
+- '154020000002'
+versions:
+- date: 2026-12-19
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-19
+  rus: 2026-12-19
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234733/kaz/19.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234733/rus/19.12.2026
